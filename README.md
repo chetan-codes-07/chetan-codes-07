@@ -1,28 +1,21 @@
-<h1 align="center">Chetan G</h1>
+![Chetan’s dark pixel studio with a scrolling commit log and a sleeping cat](./assets/studio.gif)
 
-<p align="center">Building with TypeScript, React, and Next.js</p>
+The monitor scrolls through recent commits. Each book on the shelf represents a language from my public repositories.
 
-<p align="center">
-  <a href="https://chetangehlot.com">Portfolio</a>
-  ·
-  <a href="https://github.com/chetan-codes-07?tab=repositories">Repositories</a>
+[GitHub](https://github.com/chetan-codes-07) · [Portfolio](https://chetangehlot.com)
+
+![About Chetan G, a JavaScript and TypeScript developer](./assets/about.png)
+
+![4 public repositories, 0 stars, 3 active days, 1-day best streak in the past year](./assets/stats.png)
+
+![Projects](./assets/projects.png)
+
+<p>
+<a href="https://github.com/chetan-codes-07/chetan-codes-07"><img width="49%" src="./assets/repo-0.png" alt="chetan-codes-07 — GitHub profile"></a>
+<a href="https://github.com/chetan-codes-07/Next.js-Boilerplate"><img width="49%" src="./assets/repo-1.png" alt="Next.js-Boilerplate — Next.js starter"></a>
 </p>
 
-## My GitHub skyline
-
-<p align="center">
-  <a href="https://gitcity.natrajx.in/chetan-codes-07">
-    <img
-      src="https://gitcity.natrajx.in/api/svg?u=chetan-codes-07&amp;theme=aurora"
-      alt="3D skyline of Chetan's GitHub contributions over the past year"
-      width="100%"
-    />
-  </a>
+<p>
+<a href="https://github.com/chetan-codes-07/employee--salary-management"><img width="49%" src="./assets/repo-2.png" alt="Salary management — Employee salary management"></a>
+<a href="https://github.com/chetan-codes-07/scrollkit"><img width="49%" src="./assets/repo-3.png" alt="scrollkit — Scroll animation hooks"></a>
 </p>
-
-Each building represents a day of activity. Taller buildings mean more contributions. Click the skyline to explore the city.
-
-## Projects
-
-- **[ScrollKit](https://github.com/chetan-codes-07/scrollkit)** — Scroll animation hooks and components for React and Next.js.
-- **[ACME Compensation](https://github.com/chetan-codes-07/employee--salary-management)** — An HR demo for managing fictional employee salaries and reviewing group compensation. [Live demo](https://salary.chetangehlot.com/)
